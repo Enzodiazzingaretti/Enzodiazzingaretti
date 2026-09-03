@@ -26,7 +26,7 @@
 
 I came to code from 3D and motion design, which is why my work tends to live in the gap between the two: a WebGL hero that runs at 60fps on a mid-range phone, an image pipeline that takes a gallery from 20 MB to 3.6 MB, an admin panel a non-technical client can actually use without calling me.
 
-Everything below is live, in production, and used by real people — three of these were built for paying clients.
+Everything below is live, in production, and used by real people — three of these were built for someone else, to their brief.
 
 - 🎛️ **Building:** generative work in `/lab` and an iCal sync service that merges Airbnb + Booking reservations into one calendar
 - 🌎 **Remote from Argentina (UTC−3)** — full overlap with US hours, mornings with Europe. Advanced English, comfortable in client calls and code review
@@ -139,7 +139,7 @@ Things that show up in every repo here, because I think they're the job and not 
 
 Llegué al código desde el 3D y el motion design, y por eso mi trabajo suele vivir en el medio de los dos: un hero WebGL que corre a 60fps en un celular de gama media, un pipeline de imágenes que baja una galería de 20 MB a 3,6 MB, un panel de administración que un cliente sin conocimientos técnicos usa sin llamarme.
 
-Todo lo que está arriba está en producción y lo usa gente real — tres de estos proyectos fueron para clientes.
+Todo lo que está arriba está en producción y lo usa gente real — tres de estos los hice para otra persona, con sus requerimientos.
 
 - 🎛️ **Construyendo:** obra generativa en `/lab` y un servicio de sincronización iCal que junta las reservas de Airbnb y Booking en un solo calendario
 - 🌎 **Remoto desde Argentina (UTC−3)** — solapamiento completo con EE. UU., mañanas con Europa. Inglés avanzado, cómodo en calls con cliente y en code review
